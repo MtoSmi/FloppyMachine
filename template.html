@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="refresh" content="2">
+    <title>Floppy Machine</title>
+    <link rel="stylesheet" href="https://unpkg.com/98.css">
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background: #008080;
+        }
+
+        .status-display {
+            border: 2px inset;
+            border-color: #dfdfdf #808080 #808080 #dfdfdf;
+            background: #c0c0c0;
+            padding: 10px;
+            margin: 4px;
+            text-align: center;
+            min-height: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .status-emoji {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        .status-text {
+            font-weight: bold;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+<div class="window" style="width: 60%; display: block">
+    <div class="title-bar">
+        <div class="title-bar-text">Floppy Machine</div>
+        <div class="title-bar-controls">
+            <button aria-label="Aiuto" class="help"></button>
+            <button aria-label="Chiudi" class="close"></button>
+        </div>
+    </div>
+
+    <div class="window-body">
+        <div class="status-display">
+            <div class="status-emoji"><!-- STATUS_EMOJI --></div>
+            <div class="status-text"><!-- STATUS_TEXT --></div>
+            <div class="progress-indicator segmented">
+                <span class="progress-indicator-bar" <!-- PROGRESS_STYLE -->></span>
+            </div>
+        </div>
+
+        <fieldset style="margin: 4px; border: 2px solid; border-color: #dfdfdf #808080 #808080 #dfdfdf;">
+            <legend style="padding: 0 4px;">Log Attività</legend>
+            <div class="sunken-panel">
+                <table class="interactive" style="width: -webkit-fill-available;">
+                    <thead>
+                    <tr>
+                        <td>Data e Ora</td>
+                        <td>Azione</td>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <!-- LOG -->
+                    </tbody>
+                </table>
+            </div>
+        </fieldset>
+    </div>
+
+    <div class="status-bar">
+        <p class="status-bar-field">Versione: 1.0.0 BETA</p>
+        <p class="status-bar-field">Status: Online 🟢</p>
+        <p class="status-bar-field">Ultimo aggiornamento: <!-- LAST_UPDATE --></p>
+    </div>
+</div>
+</body>
+</html>
